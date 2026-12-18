@@ -1,0 +1,37 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing what you built.
+        Put the name of your build in the title box.
+  - type: textarea
+    id: what-it-does
+    attributes:
+      label: "What does it do?"
+      description: "A line or two in plain words. Say who it is for if that helps."
+    validations:
+      required: true
+  - type: input
+    id: repo-link
+    attributes:
+      label: "Link to its repo"
+      description: "The repo you actually work in, so the link always shows your latest version. It needs to be public."
+      placeholder: "https://github.com/your-name/your-build"
+    validations:
+      required: true
+  - type: dropdown
+    id: help-wanted
+    attributes:
+      label: "Would you like help with it?"
+      options:
+        - "Yes, contributions are welcome"
+        - "Not right now"
+    validations:
+      required: true
+  - type: checkboxes
+    id: before-you-post
+    attributes:
+      label: "Before you post"
+      options:
+        - label: "This is my own work, and the repo holds no Glitch engine files, nothing from my memory folder, and no keys or passwords."
+          required: true
